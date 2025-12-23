@@ -1,5 +1,5 @@
-/* CITY COMPLAINT MANAGEMENT SYSTEM (SOMALIA)
-   Complete Schema + Sample Data (Somali Context)
+/* CITY COMPLAINT MANAGEMENT SYSTEM (BOSASO, SOMALIA)
+    Complete Schema + Sample Data (Bosaso Context)
 */
 
 -- -----------------------------------------------------
@@ -156,14 +156,14 @@ INSERT INTO users (role_id, full_name, email, phone, password_hash) VALUES
 
 -- Citizen Profile
 INSERT INTO citizens (user_id, national_id, address) VALUES 
-(4, 'NID-SOM-100200', 'Kaxda, Laamiga dhinaciisa');
+(4, 'NID-SOM-100200', 'Guryosamo, Bosaso, Puntland');
 
--- Areas (Mogadishu Districts)
+-- Areas (Bosaso Neighborhoods)
 INSERT INTO areas (district_name, neighborhood_name) VALUES 
-('Hodan', 'Digfeer'),
-('Waberi', '21 October'),
-('Bondhere', 'Wiil-waal'),
-('Hamar Weyne', 'Boocle');
+('Bosaso', 'New Bosaso'),
+('Bosaso', 'Guryosamo'),
+('Bosaso', 'Biyo Kulule'),
+('Bosaso', 'Raas Caseyr');
 
 -- Departments & Services
 INSERT INTO departments (department_name, head_user_id) VALUES 
@@ -192,4 +192,4 @@ INSERT INTO sentiment_levels (sentiment_id, sentiment_label, score) VALUES
 
 -- Sample Complaint
 INSERT INTO complaints (citizen_id, service_id, area_id, priority_id, current_status_id, sentiment_id, description) VALUES 
-(1, 2, 1, 1, 1, 1, 'Bullaacada ayaa dillaacday agagaarka isbitaalka Digfeer.');
+(1, 2, 2, 1, 1, 1, 'Bullaacada ayaa dillaacday agagaarka isgoyska New Bosaso.');
