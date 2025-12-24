@@ -16,6 +16,8 @@ STRICT RULES (MANDATORY):
 - Use PHP sessions
 - Focus on folder structure and database correctness
 
+
+-test
 ROLES ONLY (NO PERMISSIONS SYSTEM):
 Use ONLY roles from the roles table.
 Roles:
